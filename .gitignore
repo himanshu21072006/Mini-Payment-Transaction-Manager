@@ -1,0 +1,15 @@
+
+# Compiled Java files
+*.class
+
+# Runtime payment data
+balances.properties
+transactions.dat
+
+# Temporary and corrupted test files
+*.tmp
+corrupted.dat
+
+# IDE files
+.vscode/
+.idea/
