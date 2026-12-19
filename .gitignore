@@ -1,6 +1,9 @@
 
 # Compiled Java files
 *.class
+*.dat
+balances.properties
+*-backup.*
 
 # Runtime payment data
 balances.properties
